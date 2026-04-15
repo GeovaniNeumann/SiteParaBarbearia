@@ -1,0 +1,84 @@
+/* Importação das fontes do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;500;700;900&display=swap');
+
+/* Reset e estilos globais */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%);
+  color: #ffffff;
+  overflow-x: hidden;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Estilos de scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ffd700;
+}
+
+/* Seleção de texto */
+::selection {
+  background: #D4AF37;
+  color: #000000;
+}
+
+/* Tipografia - Títulos com Bebas Neue */
+h1, h2, h3, .section-title, .hero-title, .logo-title {
+  font-family: 'Bebas Neue', cursive;
+  letter-spacing: 2px;
+}
+
+/* Textos com Roboto */
+p, span, li, a, button, input, select, textarea, .nav a, .btn-primary, .btn-secondary {
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Classes utilitárias de tipografia */
+.text-bold {
+  font-weight: 700;
+}
+
+.text-medium {
+  font-weight: 500;
+}
+
+.text-light {
+  font-weight: 300;
+}
+
+.text-gold {
+  color: #D4AF37;
+}
+
+.text-center {
+  text-align: center;
+}

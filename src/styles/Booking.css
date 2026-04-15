@@ -1,0 +1,332 @@
+.booking {
+  padding: 5rem 0;
+  background: #0a0a0a;
+  position: relative;
+}
+
+.booking-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-tag {
+  display: inline-block;
+  color: #888;
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  font-family: 'Roboto', sans-serif;
+  text-transform: uppercase;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 400;
+  margin-bottom: 0.5rem;
+  color: #ffffff;
+  font-family: 'Bebas Neue', cursive;
+  letter-spacing: 2px;
+}
+
+.section-title span {
+  color: #D4AF37;
+  font-family: 'Bebas Neue', cursive;
+}
+
+.section-divider {
+  width: 50px;
+  height: 2px;
+  background: #D4AF37;
+  margin: 1rem auto;
+}
+
+.section-subtitle {
+  color: #888;
+  max-width: 500px;
+  margin: 0 auto;
+  font-family: 'Roboto', sans-serif;
+  font-size: 0.9rem;
+}
+
+.booking-container {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 2rem;
+}
+
+/* Cards de informação */
+.booking-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.info-card {
+  background: #111;
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid #222;
+  transition: border-color 0.3s ease;
+}
+
+.info-card:hover {
+  border-color: #333;
+}
+
+.info-card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #D4AF37;
+  font-family: 'Roboto', sans-serif;
+  letter-spacing: 1px;
+}
+
+.info-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.info-card li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+  color: #aaa;
+  font-size: 0.85rem;
+  font-family: 'Roboto', sans-serif;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.info-card li:last-child {
+  border-bottom: none;
+}
+
+.info-card li i {
+  color: #D4AF37;
+  width: 18px;
+  font-size: 0.8rem;
+}
+
+/* Schedule list */
+.schedule-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.schedule-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 0;
+  color: #aaa;
+  font-size: 0.85rem;
+  font-family: 'Roboto', sans-serif;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.schedule-item:last-child {
+  border-bottom: none;
+}
+
+.schedule-item strong {
+  color: #D4AF37;
+  font-weight: 500;
+}
+
+.schedule-item.closed strong {
+  color: #ff4444;
+}
+
+/* Contact card */
+.contact-card {
+  background: #111;
+  border-radius: 12px;
+  padding: 1rem;
+  border: 1px solid #222;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.contact-item:last-child {
+  border-bottom: none;
+}
+
+.contact-item i {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1a1a1a;
+  border-radius: 8px;
+  color: #D4AF37;
+  font-size: 1rem;
+}
+
+.contact-item div {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-item strong {
+  font-size: 0.7rem;
+  color: #666;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.contact-item span {
+  font-size: 0.85rem;
+  color: #ddd;
+}
+
+/* Formulário */
+.booking-form {
+  background: #111;
+  border-radius: 12px;
+  padding: 1.8rem;
+  border: 1px solid #222;
+}
+
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #888;
+  font-family: 'Roboto', sans-serif;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.form-input,
+.form-select {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 0.9rem;
+  font-family: 'Roboto', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.form-input:hover,
+.form-select:hover {
+  border-color: #3a3a3a;
+}
+
+.form-input:focus,
+.form-select:focus {
+  outline: none;
+  border-color: #D4AF37;
+  background: #1f1f1f;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+/* Botão */
+.submit-btn {
+  width: 100%;
+  background: #D4AF37;
+  color: #000;
+  padding: 1rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: 'Roboto', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.submit-btn:hover {
+  background: #c5a32e;
+  transform: translateY(-2px);
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.form-note {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.7rem;
+  color: #666;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .booking {
+    padding: 3rem 0;
+  }
+  
+  .booking-container {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .booking-form {
+    padding: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title {
+    font-size: 1.6rem;
+  }
+  
+  .info-card h3 {
+    font-size: 0.9rem;
+  }
+  
+  .info-card li {
+    font-size: 0.75rem;
+  }
+  
+  .schedule-item {
+    font-size: 0.75rem;
+  }
+  
+  .contact-item span {
+    font-size: 0.75rem;
+  }
+}
