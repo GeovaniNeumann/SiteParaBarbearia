@@ -82,3 +82,25 @@ p, span, li, a, button, input, select, textarea, .nav a, .btn-primary, .btn-seco
 .text-center {
   text-align: center;
 }
+
+/* Aumento geral de fontes no mobile */
+@media (max-width: 768px) {
+  body {
+    font-size: 16px; /* Base maior */
+  }
+  
+  .container {
+    padding: 0 16px;
+  }
+  
+  /* Aumenta textos gerais */
+  p, li, span, a, button, input, select, textarea {
+    font-size: 1rem; /* 16px base */
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 15px;
+  }
+}

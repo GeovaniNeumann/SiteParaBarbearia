@@ -455,3 +455,44 @@
     font-size: 0.8rem;
   }
 }
+
+/* Adicione ao final do About.css */
+
+@media (max-width: 768px) {
+  .section-tag {
+    font-size: 0.85rem;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .section-subtitle {
+    font-size: 0.95rem;
+  }
+  
+  .about-text h3 {
+    font-size: 1.5rem;
+  }
+  
+  .about-text p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+  
+  .feature-content h4 {
+    font-size: 1.1rem;
+  }
+  
+  .feature-content p {
+    font-size: 0.9rem;
+  }
+  
+  .image-badge span {
+    font-size: 1.3rem;
+  }
+  
+  .image-badge p {
+    font-size: 0.75rem;
+  }
+}

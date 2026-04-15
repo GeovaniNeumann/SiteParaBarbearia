@@ -330,3 +330,57 @@
     font-size: 0.75rem;
   }
 }
+
+/* Adicione ao final do Booking.css */
+
+@media (max-width: 768px) {
+  .section-tag {
+    font-size: 0.85rem;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .section-subtitle {
+    font-size: 0.95rem;
+  }
+  
+  .info-card h3 {
+    font-size: 1rem;
+  }
+  
+  .info-card li {
+    font-size: 0.9rem;
+  }
+  
+  .booking-schedule-item {
+    font-size: 0.9rem;
+  }
+  
+  .form-group label {
+    font-size: 0.85rem;
+  }
+  
+  .form-input, .form-select {
+    font-size: 0.95rem;
+    padding: 0.8rem 1rem;
+  }
+  
+  .submit-btn {
+    font-size: 0.9rem;
+    padding: 0.9rem;
+  }
+  
+  .form-note {
+    font-size: 0.75rem;
+  }
+  
+  .quality-seal strong {
+    font-size: 0.85rem;
+  }
+  
+  .quality-seal span {
+    font-size: 0.75rem;
+  }
+}

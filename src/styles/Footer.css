@@ -258,7 +258,7 @@
   transform: translateX(0);
 }
 
-/* Contato Centralizado - Sem ícones */
+/* Contato */
 .contact-info-centered {
   text-align: left;
 }
@@ -308,7 +308,7 @@
   font-size: 0.9rem;
 }
 
-/* Copyright */
+/* Copyright - Desktop */
 .copyright-wrapper {
   text-align: center;
   padding-top: 1rem;
@@ -323,7 +323,7 @@
 
 .developer-text {
   color: #666;
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   font-family: 'Roboto', sans-serif;
 }
 
@@ -336,13 +336,13 @@
 }
 
 .developer-link:hover {
-  color: #666;
+  color: #ffd700;
   text-decoration: underline;
 }
 
-/* ==================== RESPONSIVIDADE MOBILE ALINHADA À ESQUERDA ==================== */
+/* ==================== RESPONSIVIDADE ==================== */
 
-/* Tablet (768px - 1024px) */
+/* Tablet */
 @media (max-width: 968px) {
   .footer-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -350,7 +350,7 @@
   }
 }
 
-/* Mobile (até 768px) - Tudo alinhado à esquerda */
+/* Mobile (até 768px) */
 @media (max-width: 768px) {
   .footer-premium {
     padding: 3rem 0 1.5rem;
@@ -361,51 +361,72 @@
     gap: 1.8rem;
   }
   
-  .logo-text-premium {
-    font-size: 1.3rem;
-  }
-  
-  /* Alinhar tudo à esquerda no mobile */
-  .footer-col {
-    text-align: left;
-  }
-  
-  .logo-premium {
-    justify-content: flex-start;
-  }
-  
-  .gold-line {
-    margin: 0.5rem 0;
-  }
-  
   .footer-description-premium {
-    text-align: left;
-  }
-  
-  .social-icons-premium {
-    justify-content: flex-start;
+    font-size: 0.9rem;
   }
   
   .footer-title {
-    display: inline-block;
-    text-align: left;
-  }
-  
-  .title-underline {
-    left: 0;
-    transform: none;
+    font-size: 1rem;
   }
   
   .footer-link-item {
-    justify-content: flex-start;
+    font-size: 0.9rem;
+  }
+  
+  .contact-info-centered p {
+    font-size: 0.9rem;
+  }
+  
+  .copyright-text {
+    font-size: 0.75rem;
+  }
+  
+  /* OCULTA O NOME DO DESENVOLVEDOR NO MOBILE */
+  .developer-text {
+    display: none;
+  }
+  
+  /* Alinhamento à esquerda */
+  .footer-col {
+    text-align: left !important;
+  }
+  
+  .logo-premium {
+    justify-content: flex-start !important;
+  }
+  
+  .gold-line {
+    margin: 0.5rem 0 !important;
+  }
+  
+  .footer-description-premium {
+    text-align: left !important;
+  }
+  
+  .social-icons-premium {
+    justify-content: flex-start !important;
+  }
+  
+  .footer-title {
+    display: inline-block !important;
+    text-align: left !important;
+  }
+  
+  .title-underline {
+    left: 0 !important;
+    transform: none !important;
+  }
+  
+  .footer-link-item {
+    justify-content: flex-start !important;
   }
   
   .contact-info-centered {
-    text-align: left;
+    text-align: left !important;
   }
 }
 
-/* Mobile médio (até 568px) - Grid 1 coluna, alinhado à esquerda */
+/* Mobile médio (até 568px) */
 @media (max-width: 568px) {
   .footer-grid {
     grid-template-columns: 1fr;
@@ -416,43 +437,67 @@
     padding: 0 20px;
   }
   
-  /* Mantém alinhamento à esquerda */
-  .footer-col {
-    text-align: left;
-  }
-  
-  .logo-premium {
-    justify-content: flex-start;
-  }
-  
-  .gold-line {
-    margin: 0.5rem 0;
-  }
-  
   .footer-description-premium {
-    text-align: left;
-  }
-  
-  .social-icons-premium {
-    justify-content: flex-start;
+    font-size: 1rem;
   }
   
   .footer-title {
-    display: inline-block;
-    text-align: left;
-  }
-  
-  .title-underline {
-    left: 0;
-    transform: none;
+    font-size: 1.1rem;
   }
   
   .footer-link-item {
-    justify-content: flex-start;
+    font-size: 1rem;
+  }
+  
+  .contact-info-centered p {
+    font-size: 1rem;
+  }
+  
+  .copyright-text {
+    font-size: 0.8rem;
+  }
+  
+  /* Mantém oculto */
+  .developer-text {
+    display: none;
+  }
+  
+  .footer-col {
+    text-align: left !important;
+  }
+  
+  .logo-premium {
+    justify-content: flex-start !important;
+  }
+  
+  .gold-line {
+    margin: 0.5rem 0 !important;
+  }
+  
+  .footer-description-premium {
+    text-align: left !important;
+  }
+  
+  .social-icons-premium {
+    justify-content: flex-start !important;
+  }
+  
+  .footer-title {
+    display: inline-block !important;
+    text-align: left !important;
+  }
+  
+  .title-underline {
+    left: 0 !important;
+    transform: none !important;
+  }
+  
+  .footer-link-item {
+    justify-content: flex-start !important;
   }
   
   .contact-info-centered {
-    text-align: left;
+    text-align: left !important;
   }
 }
 
@@ -467,34 +512,33 @@
   }
   
   .logo-img-premium {
-    height: 45px;
+    height: 50px;
   }
   
   .logo-text-premium {
-    font-size: 1.1rem;
+    font-size: 1.3rem;
   }
   
   .footer-description-premium {
-    font-size: 0.75rem;
-  }
-  
-  .social-icon-circle {
-    width: 35px;
-    height: 35px;
+    font-size: 0.95rem;
   }
   
   .footer-title {
-    font-size: 0.85rem;
+    font-size: 1rem;
   }
   
   .footer-link-item,
   .contact-info-centered p {
+    font-size: 0.95rem;
+  }
+  
+  .copyright-text {
     font-size: 0.75rem;
   }
   
-  .copyright-text,
+  /* Mantém oculto */
   .developer-text {
-    font-size: 0.6rem;
+    display: none;
   }
 }
 
@@ -505,28 +549,37 @@
   }
   
   .logo-img-premium {
-    height: 40px;
+    height: 45px;
   }
   
   .logo-text-premium {
-    font-size: 1rem;
+    font-size: 1.1rem;
   }
   
   .footer-description-premium {
-    font-size: 0.7rem;
+    font-size: 0.85rem;
   }
   
   .footer-title {
-    font-size: 0.8rem;
+    font-size: 0.9rem;
   }
   
   .footer-link-item,
   .contact-info-centered p {
+    font-size: 0.85rem;
+  }
+  
+  .copyright-text {
     font-size: 0.7rem;
+  }
+  
+  /* Mantém oculto */
+  .developer-text {
+    display: none;
   }
 }
 
-/* Landscape mode (celular deitado) */
+/* Landscape mode */
 @media (max-width: 768px) and (orientation: landscape) {
   .footer-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -535,5 +588,17 @@
   
   .footer-premium {
     padding: 2rem 0 1rem;
+  }
+  
+  /* Mantém oculto no landscape também */
+  .developer-text {
+    display: none;
+  }
+}
+
+/* Desktop - Garante que aparece */
+@media (min-width: 769px) {
+  .developer-text {
+    display: block;
   }
 }
