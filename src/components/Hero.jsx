@@ -11,7 +11,7 @@ function Hero() {
       {/* Imagem específica para mobile */}
       <div className="hero-mobile-bg">
         <img 
-          src="https://i.ibb.co/v6PJZZJS/Sem-nome-Post-para-Instagram-45-7.png" 
+          src="https://i.ibb.co/svZ3j990/Sem-nome-Post-para-Instagram-45-7-removebg-preview.png" 
           alt="Vikings Barbearia" 
           className="hero-mobile-img"
         />
