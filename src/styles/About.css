@@ -92,22 +92,6 @@
   z-index: 2;
 }
 
-.section-tag {
-  display: inline-block;
-  color: #D4AF37;
-  font-size: 0.8rem;
-  letter-spacing: 4px;
-  font-weight: 600;
-  margin-bottom: 1rem;
-  font-family: 'Roboto', sans-serif;
-  text-transform: uppercase;
-  position: relative;
-  padding: 0.5rem 1rem;
-  background: rgba(212, 175, 55, 0.1);
-  border-radius: 50px;
-  backdrop-filter: blur(4px);
-  animation: fadeInDown 0.8s ease;
-}
 
 @keyframes fadeInDown {
   from {
@@ -120,49 +104,11 @@
   }
 }
 
-.section-title {
-  font-size: 3.5rem;
-  font-weight: 400;
-  margin-bottom: 0.5rem;
-  color: #ffffff;
-  font-family: 'Bebas Neue', cursive;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  animation: fadeInUp 0.8s ease;
-}
-
-.section-title span {
-  color: #D4AF37;
-  font-family: 'Bebas Neue', cursive;
-  position: relative;
-  display: inline-block;
-}
-
-.section-title span::before {
-  content: '';
-  position: absolute;
-  bottom: -5px;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: linear-gradient(90deg, #D4AF37, transparent);
-  transform: scaleX(0);
-  animation: expandLine 1s ease forwards 0.5s;
-}
 
 @keyframes expandLine {
   to {
     transform: scaleX(1);
   }
-}
-
-.section-divider {
-  width: 80px;
-  height: 3px;
-  background: linear-gradient(90deg, #D4AF37, #ffd700, #D4AF37);
-  margin: 1.5rem auto;
-  border-radius: 3px;
-  animation: pulse 2s infinite;
 }
 
 @keyframes pulse {
@@ -176,16 +122,6 @@
   }
 }
 
-.section-subtitle {
-  color: #999;
-  max-width: 600px;
-  margin: 0 auto;
-  font-family: 'Roboto', sans-serif;
-  font-weight: 400;
-  font-size: 1rem;
-  line-height: 1.6;
-  animation: fadeInUp 0.8s ease 0.2s backwards;
-}
 
 .about-content {
   display: grid;
@@ -456,21 +392,6 @@
   }
 }
 
-/* Adicione ao final do About.css */
-
-@media (max-width: 768px) {
-  .section-tag {
-    font-size: 0.85rem;
-  }
-  
-  .section-title {
-    font-size: 2rem;
-  }
-  
-  .section-subtitle {
-    font-size: 0.95rem;
-  }
-  
   .about-text h3 {
     font-size: 1.5rem;
   }
@@ -495,4 +416,3 @@
   .image-badge p {
     font-size: 0.75rem;
   }
-}

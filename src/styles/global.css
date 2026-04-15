@@ -104,3 +104,64 @@ p, span, li, a, button, input, select, textarea, .nav a, .btn-primary, .btn-seco
     font-size: 15px;
   }
 }
+
+/* ==================== SEÇÕES COMPARTILHADAS ==================== */
+
+.section-tag {
+  display: inline-block;
+  color: #D4AF37;
+  font-size: 0.8rem;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  font-family: 'Roboto', sans-serif;
+  text-transform: uppercase;
+  padding: 0.5rem 1rem;
+  background: rgba(212, 175, 55, 0.1);
+  border-radius: 50px;
+}
+
+.section-title {
+  font-size: 3rem;
+  font-weight: 400;
+  margin-bottom: 0.5rem;
+  color: #ffffff;
+  font-family: 'Bebas Neue', cursive;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.section-title span {
+  color: #D4AF37;
+  font-family: 'Bebas Neue', cursive;
+}
+
+.section-divider {
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #D4AF37, #ffd700, #D4AF37);
+  margin: 1.5rem auto;
+  border-radius: 3px;
+}
+
+.section-subtitle {
+  color: #999;
+  max-width: 600px;
+  margin: 0 auto;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Responsivo compartilhado */
+@media (max-width: 768px) {
+  .section-tag    { font-size: 0.85rem; }
+  .section-title  { font-size: 2rem; }
+  .section-subtitle { font-size: 0.95rem; }
+}
+
+@media (max-width: 480px) {
+  .section-tag   { font-size: 0.7rem; }
+  .section-title { font-size: 1.6rem; }
+}

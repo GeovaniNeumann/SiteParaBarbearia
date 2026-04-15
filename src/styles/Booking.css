@@ -9,45 +9,6 @@
   margin-bottom: 3rem;
 }
 
-.section-tag {
-  display: inline-block;
-  color: #888;
-  font-size: 0.75rem;
-  letter-spacing: 3px;
-  font-weight: 500;
-  margin-bottom: 1rem;
-  font-family: 'Roboto', sans-serif;
-  text-transform: uppercase;
-}
-
-.section-title {
-  font-size: 2.5rem;
-  font-weight: 400;
-  margin-bottom: 0.5rem;
-  color: #ffffff;
-  font-family: 'Bebas Neue', cursive;
-  letter-spacing: 2px;
-}
-
-.section-title span {
-  color: #D4AF37;
-  font-family: 'Bebas Neue', cursive;
-}
-
-.section-divider {
-  width: 50px;
-  height: 2px;
-  background: #D4AF37;
-  margin: 1rem auto;
-}
-
-.section-subtitle {
-  color: #888;
-  max-width: 500px;
-  margin: 0 auto;
-  font-family: 'Roboto', sans-serif;
-  font-size: 0.9rem;
-}
 
 .booking-container {
   display: grid;
