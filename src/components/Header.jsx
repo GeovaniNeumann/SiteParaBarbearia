@@ -14,6 +14,12 @@ function Header() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  useEffect(() => {
+    return () => {
+      document.body.style.overflow = 'auto';
+    };
+  }, []);
+
   const toggleMenu = () => {
     setIsMenuOpen(!isMenuOpen);
     document.body.style.overflow = !isMenuOpen ? 'hidden' : 'auto';
@@ -29,12 +35,12 @@ function Header() {
       <div className="container header-container">
         <div className="logo">
           <img 
-            src="https://i.ibb.co/svZ3j990/Sem-nome-Post-para-Instagram-45-7-removebg-preview.png" 
-            alt="Vikings Barbearia" 
+            src="https://i.ibb.co/R4NnRDRp/Sem-nome-250-x-100-px-4.png" 
+            alt="Site Barbearia" 
             className="logo-img"
           />
           <div className="logo-text">
-            <span className="logo-title">VIKINGS</span>
+            <span className="logo-title">SITE</span>
             <span className="logo-subtitle">BARBEARIA</span>
           </div>
         </div>
@@ -48,7 +54,11 @@ function Header() {
         </nav>
 
         {/* Botão Menu Mobile */}
-        <button className={`mobile-menu-btn ${isMenuOpen ? 'active' : ''}`} onClick={toggleMenu}>
+        <button 
+          className={`mobile-menu-btn ${isMenuOpen ? 'active' : ''}`} 
+          onClick={toggleMenu}
+          aria-label="Menu"
+        >
           <span></span>
           <span></span>
           <span></span>
@@ -60,27 +70,27 @@ function Header() {
             <div className="mobile-menu-header">
               <div className="mobile-logo">
                 <img 
-                  src="https://i.ibb.co/svZ3j990/Sem-nome-Post-para-Instagram-45-7-removebg-preview.png" 
-                  alt="Vikings Barbearia"
+                  src="https://i.ibb.co/R4NnRDRp/Sem-nome-250-x-100-px-4.png" 
+                  alt="Site Barbearia"
                 />
-                <span>VIKINGS BARBEARIA</span>
+                <span>SITE BARBEARIA</span>
               </div>
             </div>
             <nav className="mobile-nav">
               <a href="#home" onClick={closeMenu}>
-                <i className="fas fa-home"></i>
+                <i className="fas fa-cut"></i>
                 <span>Início</span>
               </a>
               <a href="#sobre" onClick={closeMenu}>
-                <i className="fas fa-skull"></i>
+                <i className="fas fa-users"></i>
                 <span>Sobre</span>
               </a>
               <a href="#galeria" onClick={closeMenu}>
-                <i className="fas fa-images"></i>
+                <i className="fas fa-camera"></i>
                 <span>Galeria</span>
               </a>
               <a href="#agendamento" onClick={closeMenu}>
-                <i className="fas fa-calendar-alt"></i>
+                <i className="fas fa-calendar-check"></i>
                 <span>Agendamento</span>
               </a>
             </nav>
@@ -90,9 +100,9 @@ function Header() {
                 AGENDAR HORÁRIO
               </a>
               <div className="mobile-social">
-                <a href="#"><i className="fab fa-instagram"></i></a>
-                <a href="#"><i className="fab fa-facebook-f"></i></a>
-                <a href="#"><i className="fab fa-whatsapp"></i></a>
+                <a href="#" aria-label="Instagram"><i className="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i className="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="WhatsApp"><i className="fab fa-whatsapp"></i></a>
               </div>
             </div>
           </div>

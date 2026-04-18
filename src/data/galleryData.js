@@ -7,7 +7,7 @@ export const galleryImages = [
   },
   {
     id: 2,
-    url: 'https://i.ibb.co/500mxGF/brave-enough-brutal-lumberjack-cutting-wood-sharp-blade-brutality-masculinity-bearded-lumberjack-lum.jpg',
+    url: 'https://i.ibb.co/q3tHZnGd/front-view-man-posing-chair.jpg',
     title: 'Barba de Guerreiro',
     category: 'Barba'
   },

@@ -11,46 +11,43 @@ function Hero() {
       {/* Imagem específica para mobile */}
       <div className="hero-mobile-bg">
         <img 
-          src="https://i.ibb.co/0jbhrnyd/Sem-nome-800-x-1200-px.png" 
-          alt="Vikings Barbearia" 
+          src="https://i.ibb.co/4wC73ytg/b-H5WZ.jpg" 
+          alt="Neumann Barbearia" 
           className="hero-mobile-img"
         />
+        {/* Overlay para dar leitura ao texto no mobile */}
+        <div className="mobile-overlay"></div>
       </div>
 
       <div className="container hero-container">
         <div className="hero-content">
           <div className="hero-badge">
-            <span>⚔️ DESDE 2024 ⚔️</span>
+            <span>✨ TRADIÇÃO E EXCELÊNCIA ✨</span>
           </div>
           <h1 className="hero-title">
-            FORÇA DE<br />
-            <span>GUERREIROS</span>
+            SITE A VENDA<br />
+            <span>BARBEARIA</span>
           </h1>
           <div className="hero-divider"></div>
           <p className="hero-subtitle">
-            Onde a tradição nórdica encontra o estilo moderno. 
-            Cada corte é uma batalha vencida contra a mesmice.
+            Vendo este lindo site.
           </p>
           <div className="hero-buttons">
             <a href="#agendamento" className="btn-primary">
-              <i className="fas fa-calendar-alt"></i> AGENDAR HORÁRIO
+              <i className="fas fa-calendar-alt"></i> AGENDAR
             </a>
             <a href="#sobre" className="btn-secondary">
-              <i className="fas fa-chevron-down"></i> CONHECER SAGA
+              <i className="fas fa-history"></i> SOBRE
             </a>
           </div>
           <div className="hero-stats">
             <div className="stat">
-              <span className="stat-number">500+</span>
-              <span className="stat-label">GUERREIROS</span>
-            </div>
-            <div className="stat">
-              <span className="stat-number">98%</span>
-              <span className="stat-label">SATISFAÇÃO</span>
+              <span className="stat-number">100%</span>
+              <span className="stat-label">FOCO</span>
             </div>
             <div className="stat">
               <span className="stat-number">4.9★</span>
-              <span className="stat-label">AVALIAÇÕES</span>
+              <span className="stat-label">REVIEWS</span>
             </div>
           </div>
         </div>
@@ -58,7 +55,6 @@ function Hero() {
       
       <div className="hero-scroll-indicator">
         <a href="#sobre">
-          <span>ROLAR PARA EXPLORAR</span>
           <i className="fas fa-angle-double-down"></i>
         </a>
       </div>

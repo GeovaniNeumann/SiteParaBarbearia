@@ -26,12 +26,12 @@
               <div className="logo-wrapper">
                 <div className="logo-premium">
                   <img 
-                    src="https://i.ibb.co/svZ3j990/Sem-nome-Post-para-Instagram-45-7-removebg-preview.png" 
-                    alt="Vikings Barbearia"
+                    src="https://i.ibb.co/V0Yzyjsx/Sem-nome-800-x-600-px-3.png" 
+                    alt="Site Barbearia"
                     className="logo-img-premium"
                   />
                   <div className="logo-text-premium">
-                    VIKINGS
+                    SITE
                     <span>BARBEARIA</span>
                   </div>
                 </div>
@@ -131,10 +131,10 @@
                 <span className="title-underline"></span>
               </h4>
               <div className="contact-info-centered">
-                <p>(47) 98438-0373</p>
-                <p>contato@vikingsbarbearia.com</p>
-                <p>Rua dos Navegadores, 777 - Centro</p>
-                <p>Joinville - SC, 89201-000</p>
+                <p>(41) 99755-2818</p>
+                <p>Geovanefr@gmail.com</p>
+                <p>Rua do negócio, 777 </p>
+                <p>São josé dos pinhais - PR, 83456-000</p>
               </div>
             </div>
           </div>
@@ -150,7 +150,7 @@
           {/* Copyright */}
           <div className="copyright-wrapper">
             <p className="copyright-text">
-              &copy; {currentYear} Vikings Barbearia. Todos os direitos reservados.
+              &copy; {currentYear} Vendo site Barbearia. Todos os direitos reservados.
             </p>
             <p className="developer-text">
               Desenvolvido por 

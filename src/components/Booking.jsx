@@ -30,8 +30,8 @@ function Booking() {
       navalha: 'Navalha Especial'
     };
     
-    const mensagem = `🏰 *VIKINGS BARBEARIA* ⚔️%0A%0A📋 *NOVO AGENDAMENTO*%0A%0A👤 *Nome:* ${nome}%0A📱 *Telefone:* ${telefone}%0A✂️ *Serviço:* ${servicos[servico]}%0A📅 *Data:* ${data}%0A⏰ *Horário:* ${horario}%0A%0A⚔️ *Aguardamos sua confirmação!* ⚔️`;
-    const numero = '5547984380373';
+    const mensagem = `🏰 *SITE BARBEARIA* ⚔️%0A%0A📋 *NOVO AGENDAMENTO*%0A%0A👤 *Nome:* ${nome}%0A📱 *Telefone:* ${telefone}%0A✂️ *Serviço:* ${servicos[servico]}%0A📅 *Data:* ${data}%0A⏰ *Horário:* ${horario}%0A%0A⚔️ *Aguardamos sua confirmação!* ⚔️`;
+    const numero = '5541997552818';
     
     setTimeout(() => {
       window.open(`https://wa.me/${numero}?text=${mensagem}`, '_blank');
@@ -102,14 +102,14 @@ function Booking() {
                 <i className="fas fa-phone-alt"></i>
                 <div>
                   <strong>Telefone</strong>
-                  <span>(47) 98438-0373</span>
+                  <span>(41) 99755-2818</span>
                 </div>
               </div>
               <div className="contact-item">
                 <i className="fas fa-map-marker-alt"></i>
                 <div>
                   <strong>Endereço</strong>
-                  <span>Rua dos Navegadores, 777 - Joinville/SC</span>
+                  <span>Rua do negócio, 777 - São josé dos pinhais/PR</span>
                 </div>
               </div>
             </div>
@@ -183,8 +183,8 @@ function Booking() {
             <div className="form-group">
               <label>Serviço *</label>
               <select name="servico" value={formData.servico} onChange={handleChange} className="form-select">
-                <option value="corte">Corte Tradicional Viking - R$ 45,00</option>
-                <option value="barba">Barba de Guerreiro - R$ 35,00</option>
+                <option value="corte">Corte Tradicional  - R$ 45,00</option>
+                <option value="barba">Barba - R$ 35,00</option>
                 <option value="combo">Combo Corte + Barba - R$ 70,00</option>
                 <option value="navalha">Navalha Especial - R$ 55,00</option>
               </select>

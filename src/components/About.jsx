@@ -1,22 +1,23 @@
+// src/components/About.jsx
 import React from 'react';
 import '../styles/About.css';
 
 function About() {
   const features = [
     {
-      icon: '⚔️',
-      title: 'Tradiçāo Nórdica',
-      description: 'Inspirados nos guerreiros do norte, trazemos a força e autenticidade para cada corte.'
+      icon: '🚀',
+      title: 'Alta Conversão',
+      description: 'Layout planejado estrategicamente para transformar visitantes em agendamentos reais.'
     },
     {
-      icon: '✂️',
-      title: 'Técnicas Modernas',
-      description: 'Dominamos as últimas tendências sem perder a essência do verdadeiro barbeiro.'
+      icon: '📱',
+      title: '100% Responsivo',
+      description: 'Experiência impecável em qualquer dispositivo, do smartphone ao desktop de última geração.'
     },
     {
-      icon: '🏆',
-      title: 'Experiência Premium',
-      description: 'Ambiente exclusivo, música e atendimento personalizado para você.'
+      icon: '🎨',
+      title: 'Design Exclusivo',
+      description: 'Identidade visual premium com dourado e preto fosco, elevando o valor percebido da marca.'
     }
   ];
 
@@ -24,25 +25,25 @@ function About() {
     <section id="sobre" className="about">
       <div className="container">
         <div className="about-header">
-          <span className="section-tag">NOSSA HISTÓRIA</span>
-          <h2 className="section-title">MAIS QUE UMA <span>BARBEARIA</span></h2>
+          <span className="section-tag">SOLUÇÃO DIGITAL</span>
+          <h2 className="section-title">O SITE QUE SUA <span>BARBEARIA MERECE</span></h2>
           <div className="section-divider"></div>
           <p className="section-subtitle">
-            Um espaço onde a tradição se encontra com a modernidade
+            Tecnologia de ponta para negócios que não aceitam o comum.
           </p>
         </div>
         
         <div className="about-content">
           <div className="about-text">
-            <h3>UMA JORNADA DE PAIXÃO E DEDICAÇÃO</h3>
+            <h3>POSICIONE SUA MARCA NO TOPO</h3>
             <p>
-              Fundada em 2024, a Vikings Barbearia nasceu do sonho de criar um espaço único onde 
-              o cuidado masculino é elevado a outro nível. Nossa missão é proporcionar não apenas 
-              um corte de cabelo, mas uma experiência completa de bem-estar e estilo.
+              Este não é apenas um site, é uma <strong>máquina de vendas</strong>. Desenvolvido para 
+              barbearias que buscam o público de alto padrão, este template combina estética 
+              luxuosa com uma performance técnica superior.
             </p>
             <p>
-              Com profissionais altamente capacitados e produtos de primeira linha, garantimos 
-              resultados excepcionais que realçam sua personalidade e confiança.
+              Ao adquirir este projeto, você leva um código limpo, otimizado para o Google (SEO) 
+              e totalmente customizável para refletir a história e os valores do seu negócio.
             </p>
             <div className="about-features">
               {features.map((feature, index) => (
@@ -59,12 +60,12 @@ function About() {
           
           <div className="about-image">
             <img 
-              src="https://i.ibb.co/Y40kKm5f/Sem-nome-Post-para-Instagram-45-6.png" 
-              alt="Barbearia Vikings"
+              src="https://i.ibb.co/V0Yzyjsx/Sem-nome-800-x-600-px-3.png" 
+              alt="Preview do Template Neumann"
             />
             <div className="image-badge">
-              <span>10+</span>
-              <p>Anos de Experiência</p>
+              <span>PREMIUM</span>
+              <p>UI/UX Design</p>
             </div>
           </div>
         </div>

@@ -21,7 +21,7 @@ function WhatsAppButton() {
   }, []);
 
   const handleClick = () => {
-    window.open('https://wa.me/5547984380373?text=Olá! Gostaria de mais informações sobre os serviços da Vikings Barbearia.', '_blank');
+    window.open('https://wa.me/5541997552818?text=Olá! Gostaria de mais informações sobre O site.', '_blank');
   };
 
   return (
